@@ -65,7 +65,7 @@ nav {
     
 }
 nav > a{
-    color: white;
+    color: var(--cor1);
     text-decoration:none;
     padding: 10px;
     font-weight: bold;
@@ -107,7 +107,7 @@ main h2{
     text-indent: 7px;
 }
 main img{
-    width: 100%; /* A imagem b asicamente se "espreme" e se adapta a tela*/
+    width: 100%; /* A imagem basicamente se "espreme" e se adapta a tela*/
 }
 
 main img.pequena{
@@ -158,7 +158,24 @@ header > p {
     padding-right: 10px;
     padding-left: 10px; /*os Paddings fazem com que o texto comece a se "espremer mais rápido quando a página é diminuida de tamanho"*/
     margin: auto; /*O margin auto é necesário pra centralizar pois quando foi colocado o max-width ele virou um bloco, assim o margin auto pode ser usado para centralizar ele*/
-    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.356)
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.356);
+    margin-bottom: 20px;
+}
+
+div.video {
+    background-color: var(--cor5);
+    margin: 0px -20px 30px -20px; /*basicamente pra box do vídeo ficar encostando nas bordas da box do main, ou conteúdo principal, igual feito no aside*/
+    padding: 20px;
+    padding-bottom: 58%;
+    position: relative;
+}
+
+div.video > iframe{
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 90%;
+    height: 90%;
 }
 
 header > h1{
@@ -186,3 +203,20 @@ footer a:hover{
     text-decoration: underline;
     color: var(--cor1);
 }
+
+/*VÍDEO RESPONSIVO SEM GAMBIARRA
+
+div.video {
+    background-color: var(--cor5);
+    margin: 0px -20px 30px -20px; /* mantém encostado nas bordas do main */
+   /* padding: 20px;  cria a moldura igual antes, sem precisar de top/left 5%
+ } */
+
+
+/*div.video > iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9; /* calcula a altura proporcional automaticamente */
+    /*display: block; /* remove o espacinho extra padrão embaixo de iframes 
+}*/
+
+
