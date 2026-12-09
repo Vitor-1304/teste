@@ -23,19 +23,8 @@
     font-display: swap;
 }
 
-@media (max-width: 830px) {
-    .bloco-historiaD,
-    .bloco-historiaE {
-        flex-direction: column;
-    }
-    .container-cards,
-    .cards{
-        flex-shrink: 1;
-    }
-}
-
 *{
-    margin: 0px;
+    margin: 0px;    
     padding: 0px;
 }
 
@@ -50,6 +39,15 @@
     --fonte-titulo: 'The-Wild-Breath-of-Zelda', serif;
     --fonte-extra: 'JacquardaBastarda9-Regular', cursive;
     --fonte-extra2: 'ZeldaDXTTBRK', serif;
+}
+
+nav > a{
+    padding:10px;
+    text-decoration: none;
+    color:var(--cor04);
+    border-radius: 10px;
+    transition-duration: .4s;
+    font-weight: bold;
 }
 
 html {
@@ -159,7 +157,7 @@ aside > div{
     border-image-repeat: repeat;
     margin: 100px 250px;
 }
-
+ 
 aside h2{
     font-family: var(--fonte-extra);
     color: var(--cor04);
@@ -184,6 +182,7 @@ aside li{
 }
 
 aside .container-cards{
+    display: flex;
     justify-content: space-between;
     gap: 40px;
 }
@@ -193,7 +192,8 @@ aside .cards{
     padding: 30px;
     margin: 5px;
     border: 2px solid #c9a227;
-    box-shadow: 3px 3px 2px rgba(0, 0, 0, 0.61);
+    box-shadow: 3px 3px 2px rg02 - Link não é sempre o mesmoba(0, 0, 0, 0.61);
+    flex: 1;
 }
 
 .externo{
@@ -239,4 +239,24 @@ footer > h2{
 
 footer > p{
     font-weight: bolder;
+}
+
+@media (max-width: 670px) {
+
+    .bloco-historiaD,
+    .bloco-historiaE {
+        flex-direction: column;
+    }
+
+    aside > div {
+        margin: 30px 10px;
+    }
+
+    aside .container-cards {
+        flex-direction: column;
+    }
+
+    aside .cards {
+        margin: 5px;
+    }
 }
