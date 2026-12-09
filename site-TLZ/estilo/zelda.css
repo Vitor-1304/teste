@@ -23,6 +23,17 @@
     font-display: swap;
 }
 
+@media (max-width: 830px) {
+    .bloco-historiaD,
+    .bloco-historiaE {
+        flex-direction: column;
+    }
+    .container-cards,
+    .cards{
+        flex-shrink: 1;
+    }
+}
+
 *{
     margin: 0px;
     padding: 0px;
@@ -109,10 +120,10 @@ main > section.bloco-historiaD{
     gap: 20px;
     justify-content: flex-end;
     max-width: 900px;
-    margin-left:auto;
+    margin-left: auto;
     margin-bottom: 70px;
     padding-right: 20px;
-    line-height: 25px;
+   
 }
 
 main > section.bloco-historiaE{
@@ -120,7 +131,6 @@ main > section.bloco-historiaE{
     gap: 20px;
     justify-content: flex-end;
     max-width: 900px;
-    margin-right:auto;
     margin-bottom: 70px;
     padding-left: 20px;
 }
@@ -135,6 +145,11 @@ main h3{
     font-family: var(--fonte-extra);
     font-size: 20px;
     margin-bottom: 8px;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
 }
 
 aside > div{
@@ -169,7 +184,6 @@ aside li{
 }
 
 aside .container-cards{
-    display: flex;
     justify-content: space-between;
     gap: 40px;
 }
@@ -177,7 +191,6 @@ aside .container-cards{
 aside .cards{
     background-image: url('../imagens/mapa.jpeg');
     padding: 30px;
-    flex: 1;
     margin: 5px;
     border: 2px solid #c9a227;
     box-shadow: 3px 3px 2px rgba(0, 0, 0, 0.61);
