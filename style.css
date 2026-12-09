@@ -1,0 +1,37 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: '8bitoperator_jve';
+    src: url('determinationsansweb-webfont.ttf') format('truetype');
+    font-display: swap;
+}
+
+:root{
+    --fonte0: '8bitoperator_jve', serif;
+}
+
+body{
+    background-color: rgb(2, 207, 105);
+}
+
+h1{
+    font-family: var(--fonte0);
+    font-size: 40px;
+}
+
+li > a {
+    text-decoration: none;
+    color: rgb(22, 61, 22);
+    border-radius: 10px;
+    transition-duration: .4s;
+}
+
+li > a:hover{
+    background-color: aqua;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Define o espaço exato entre cada li */
+}
