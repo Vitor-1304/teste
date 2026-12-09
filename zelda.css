@@ -1,0 +1,242 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'JacquardaBastarda9-Regular';
+    src: url('../fontes/JacquardaBastarda9-Regular.ttf') format('truetype');
+    font-display:swap;
+}
+
+@font-face {
+     font-family: 'The-Wild-Breath-of-Zelda';
+    src: url('../fontes/The-Wild-Breath-of-Zelda.otf') format('opentype');
+    font-display:swap;
+}
+@font-face { 
+     font-family:'Raleway-Regular';
+    src: url('../fontes/Raleway-Regular.ttf') format('truetype');
+    font-display:swap;
+}
+
+@font-face {
+    font-family: 'ZeldaDXTTBRK';
+    src: url('../fontes/ZeldaDXTTBRK.ttf') format('truetype');
+    font-display: swap;
+}
+
+@media (max-width: 830px) {
+    .bloco-historiaD,
+    .bloco-historiaE {
+        flex-direction: column;
+    }
+    .container-cards,
+    .cards{
+        flex-shrink: 1;
+    }
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+:root{
+    --cor0: #318C2F;
+    --cor01: #0C5E32;
+    --cor02: #D7D200;
+    --cor03: #26A000;
+    --cor04: #DFE242;
+    --cor05: #07e262;
+    --fonte-padrao: 'Raleway-Regular', Arial, sans-serif;
+    --fonte-titulo: 'The-Wild-Breath-of-Zelda', serif;
+    --fonte-extra: 'JacquardaBastarda9-Regular', cursive;
+    --fonte-extra2: 'ZeldaDXTTBRK', serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+header{
+    background-color: white;
+    color: #d7d300ea;
+    font-family: var(--fonte-titulo);
+    padding: 35px;
+    text-align: center;
+    text-shadow: 2px 2px 3px black;
+    background-image: linear-gradient(to top, var(--cor01), var(--cor0));
+    font-size: 40px;
+}
+
+nav{
+    background-color: var(--cor01);
+    margin: 20px 0px 20px 0px;
+    padding: 5px;
+    font-family: var(--fonte-extra2);
+    text-align: center;
+    background-image: linear-gradient(to right, var(--cor0), var(--cor01));
+}
+
+nav > a{
+    padding:10px;
+    text-decoration: none;
+    color:var(--cor04);
+    border-radius: 10px;
+    transition-duration: .4s;
+    font-weight: bold;
+}
+
+nav > a:hover{
+    background-color: var(--cor05);
+    color: var(--cor01);
+    padding: 6px;
+}
+
+body{
+    background-image: linear-gradient(to bottom, #1ca756, #25a000d8, var(--cor0), var(--cor01));
+}
+
+main{
+    font-weight: bold;
+    font-family: var(--fonte-padrao);
+    font-size: 15px;
+    line-height: 25px;
+}
+
+main > div.introducao p{
+    padding: 10px 0px 30px 10px;
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+main > div.introducao h2{
+    padding-bottom: 10px;
+    color: var(--cor04);
+    font-family: var(--fonte-extra);
+}
+
+main > section.bloco-historiaD{
+    display: flex;
+    gap: 20px;
+    justify-content: flex-end;
+    max-width: 900px;
+    margin-left: auto;
+    margin-bottom: 70px;
+    padding-right: 20px;
+   
+}
+
+main > section.bloco-historiaE{
+    display: flex;
+    gap: 20px;
+    justify-content: flex-end;
+    max-width: 900px;
+    margin-bottom: 70px;
+    padding-left: 20px;
+}
+main h2{
+    font-family:var(--fonte-extra);
+    color:var(--cor04);
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+main h3{
+    font-family: var(--fonte-extra);
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+aside > div{
+     border: 25px solid var(--cor02);
+    border-image-source: url('../imagens/borda-triforce.png');
+    border-image-slice: 25;
+    border-image-repeat: repeat;
+    margin: 100px 250px;
+}
+
+aside h2{
+    font-family: var(--fonte-extra);
+    color: var(--cor04);
+    padding: 10px;
+    
+}
+
+aside h3{
+    font-family: var(--fonte-extra2);
+    margin-bottom: 8px;
+    color:var(--cor01)
+}
+
+aside ul{
+    list-style-position: inside;
+    list-style-image: url('../imagens/list30.png');
+    margin-left: 12px;
+}
+
+aside li{
+    font-weight: bolder;
+}
+
+aside .container-cards{
+    justify-content: space-between;
+    gap: 40px;
+}
+
+aside .cards{
+    background-image: url('../imagens/mapa.jpeg');
+    padding: 30px;
+    margin: 5px;
+    border: 2px solid #c9a227;
+    box-shadow: 3px 3px 2px rgba(0, 0, 0, 0.61);
+}
+
+.externo{
+    color: var(--cor02);
+    text-decoration: none;
+    border-radius: 10px;
+    transition-duration: .4s;
+    padding: 5px;
+}
+
+.externo:hover{
+    background-color: #07e262;
+    color: var(--cor01);
+}
+
+a.externo::after{   
+    content: '';
+    background-image: url('../imagens/rupee.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    vertical-align: middle;
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    margin-left: 6px;
+}
+
+footer{
+    border: 5px solid var(--cor02);
+    border-radius: 10px;
+    padding: 10px;
+    max-width: 500px;
+    text-align: center;
+    align-items: center;
+    margin: 0 auto;
+    box-shadow: 3px 3px 2px rgba(0, 0, 0, 0.61);
+}
+
+footer > h2{
+    font-family: var(--fonte-extra2);
+    color: var(--cor02);
+}
+
+footer > p{
+    font-weight: bolder;
+}
